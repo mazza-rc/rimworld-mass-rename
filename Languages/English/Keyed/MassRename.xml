@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <MassRename_GizmoLabel>Set nickname</MassRename_GizmoLabel>
+  <MassRename_GizmoDesc>Give all selected colonists the same nickname.</MassRename_GizmoDesc>
+  <MassRename_DialogTitle>Set nickname for {0} colonists</MassRename_DialogTitle>
+  <MassRename_DialogHint>Leave empty to clear their nicknames.</MassRename_DialogHint>
+  <MassRename_Nickname>Nickname</MassRename_Nickname>
+  <MassRename_Number>Number them (e.g. Bob1, Bob2, …)</MassRename_Number>
+  <MassRename_Preview>Preview: {0}</MassRename_Preview>
+  <MassRename_Apply>Apply</MassRename_Apply>
+  <MassRename_Renamed>{0} colonists are now known as "{1}".</MassRename_Renamed>
+  <MassRename_Cleared>Cleared the nicknames of {0} colonists.</MassRename_Cleared>
+  <MassRename_RenamedNumbered>{0} colonists are now known as "{1}" to "{2}".</MassRename_RenamedNumbered>
+</LanguageData>
